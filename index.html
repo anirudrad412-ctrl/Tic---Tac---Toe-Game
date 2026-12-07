@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header>
+            <p class="tag">Lets Play</p>
+            <h1>TIC <span>TAC</span> TOE</h1>
+            <p class="subtitle">THINK-PLAY-WIN.</p>
+        </header>
+
+        <div class="scoreboard">
+            <div class="score-card x-card">
+                <p>PLAYER X</p>
+                <h2 id="x-score">0</h2>
+            </div>
+
+            <div class="score-card draw-card">
+                <p>DRAWS</p>
+                <h2 id="draw-score">0</h2>
+            </div>
+
+            <div class="score-card o-card">
+                <p>PLAYER O</p>
+                <h2 id="o-score">0</h2>
+            </div>
+        </div>
+
+        <div id="status">Player O's Turn</div>
+
+        <div class="container">
+            <div class="game">
+                <button class="box" aria-label="Cell 1"></button>
+                <button class="box" aria-label="Cell 2"></button>
+                <button class="box" aria-label="Cell 3"></button>
+                <button class="box" aria-label="Cell 4"></button>
+                <button class="box" aria-label="Cell 5"></button>
+                <button class="box" aria-label="Cell 6"></button>
+                <button class="box" aria-label="Cell 7"></button>
+                <button class="box" aria-label="Cell 8"></button>
+                <button class="box" aria-label="Cell 9"></button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn">↻ Reset Game</button>
+            <button id="score-reset">Reset Scoreboard</button>
+        </div>
+
+        <footer>
+            2 PLAYER MODE • LOCAL MULTIPLAYER
+            <p>Designed by Anirudra Dutta</p>
+        </footer>
+
+    </main>
+
+    <div class="msg-container hide">
+        <div class="result-card">
+            <div class="trophy" id="result-icon">🏆</div>
+            <h2>GAME OVER</h2>
+            <p id="msg">Winner!</p>
+            <button id="new-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
